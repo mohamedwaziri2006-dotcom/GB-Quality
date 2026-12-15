@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GB Quality</title>
+    <!-- Google Fonts: Poppins -->
+    <link rel="icon" type="image/png" href="GB Logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="brand">
+                <!-- Badilisha src iwe jina la faili la logo yako ulilohifadhi -->
+                <img src="logo.png" alt="GB Quality Logo" class="brand-logo" onerror="this.style.display='none'">
+                <div class="brand-text">
+                    <span class="brand-name">GB <span>QUALITY</span></span>
+                </div>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" data-i18n="nav_home">Nyumbani</a>
+                <a href="#about" data-i18n="nav_about">Kuhusu Sisi</a>
+                <a href="#services" data-i18n="nav_services">Huduma Zetu</a>
+                <a href="#process" data-i18n="nav_process">Jinsi Tunavyofanya</a>
+                <a href="#order" class="btn-nav" data-i18n="nav_order">Agiza Sasa</a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Kitufe cha Kubadilisha Lugha -->
+                <button class="lang-toggle" id="langToggle" aria-label="Change Language">
+                    <i class="fas fa-globe"></i>
+                    <span id="langLabel">EN</span>
+                </button>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Fungua menyu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="badge" data-i18n="hero_badge">GB Quality – Your Career Starts Here</span>
+                <h1 data-i18n="hero_title">Jenga Wasifu Wako wa Kitaalamu na Ushinde Usaili</h1>
+                <p data-i18n="hero_desc">
+                    Tunakusaidia kutengeneza CV za kisasa, barua za maombi ya kazi na nyaraka nyingine za kitaalamu zinazokutambulisha vizuri kwa waajiri.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#order" class="btn btn-primary">
+                        <span data-i18n="hero_btn_order">Agiza CV Yako Sasa</span> <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#services" class="btn btn-outline" data-i18n="hero_btn_services">Tazama Huduma</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <strong>500+</strong>
+                        <span data-i18n="stat_clients">Wateja Waliofanikiwa</span>
+                    </div>
+                    <div class="stat">
+                        <strong>24h</strong>
+                        <span data-i18n="stat_delivery">Kazi ya Haraka</span>
+                    </div>
+                    <div class="stat">
+                        <strong>100%</strong>
+                        <span data-i18n="stat_ats">Muonekano wa Kitaalamu</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="cv-preview-card">
+                    <div class="cv-header-bar">
+                        <div class="cv-avatar">GB</div>
+                        <div>
+                            <h4 data-i18n="card_title">Professional CV & Cover Letter</h4>
+                            <p data-i18n="card_sub">ATS-Friendly & Modern Design</p>
+                        </div>
+                        <span class="status-pill" data-i18n="card_status">Tayari</span>
+                    </div>
+                    <div class="cv-lines">
+                        <div class="line w-80"></div>
+                        <div class="line w-60"></div>
+                        <div class="cv-section-box">
+                            <span class="box-tag" data-i18n="card_exp">Uzoefu & Ujuzi</span>
+                            <div class="line w-90"></div>
+                            <div class="line w-75"></div>
+                        </div>
+                        <div class="cv-section-box orange-accent">
+                            <span class="box-tag" data-i18n="card_letter">Barua ya Maombi (Cover Letter)</span>
+                            <div class="line w-85"></div>
+                            <div class="line w-65"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Value Proposition -->
+    <section class="about section" id="about">
+        <div class="container about-grid">
+            <div class="about-text">
+                <span class="section-subtitle" data-i18n="about_sub">GB Quality – Build Your Professional Profile</span>
+                <h2 data-i18n="about_title">Kwanini Uchague GB Quality?</h2>
+                <p data-i18n="about_desc">
+                    Katika soko la ajira lenye ushindani mkubwa, CV yako na barua ya maombi ndiyo nafasi yako ya kwanza ya kumvutia mwajiri. Tunahakikisha nyaraka zako zinapangiliwa kitaalamu, hazina makosa, na zinaonesha thamani yako halisi.
+                </p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="feat_1">Miundo ya kisasa inayokubalika na mifumo ya kisasa ya ajira (ATS)</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="feat_2">Uandishi makini unaolenga nafasi ya kazi unayoomba</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="feat_3">Marekebisho ya bure mpaka uridhike na kazi yako</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="feat_4">Unapata nakala katika mfumo wa PDF na Word (editable)</span></li>
+                </ul>
+            </div>
+            <div class="about-cards">
+                <div class="mini-card">
+                    <i class="fas fa-file-signature"></i>
+                    <h3 data-i18n="mcard1_title">Professional CV</h3>
+                    <p data-i18n="mcard1_desc">Mpangilio safi unaoelezea ujuzi, elimu, na uzoefu wako kwa ufasaha.</p>
+                </div>
+                <div class="mini-card highlight">
+                    <i class="fas fa-envelope-open-text"></i>
+                    <h3 data-i18n="mcard2_title">Cover Letters</h3>
+                    <p data-i18n="mcard2_desc">Barua za maombi zinazomshawishi mwajiri kukuita kwenye usaili.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section bg-light" id="services">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle" data-i18n="serv_sub">Professional CV and Cover Letter Solutions</span>
+                <h2 data-i18n="serv_title">Huduma Zetu za Kitaalamu</h2>
+                <p data-i18n="serv_desc">Chagua huduma inayokufaa kulingana na hatua yako ya kikazi</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-id-card"></i></div>
+                    <h3 data-i18n="s1_title">Utengenezaji wa CV Mpya</h3>
+                    <p data-i18n="s1_desc">Tunatengeneza CV ya kisasa kuanzia mwanzo au kuboresha CV yako ya zamani iwe na mvuto wa kitaalamu.</p>
+                    <a href="#order" class="service-link" data-service="Utengenezaji wa CV Mpya">
+                        <span data-i18n="btn_select_service">Chagua Huduma</span> <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+
+                <div class="service-card featured">
+                    <div class="popular-tag" data-i18n="popular_tag">Inapendwa Zaidi</div>
+                    <div class="icon-box"><i class="fas fa-briefcase"></i></div>
+                    <h3 data-i18n="s2_title">Kifurushi Kamili (CV + Cover Letter)</h3>
+                    <p data-i18n="s2_desc">Pata CV ya kisasa pamoja na barua ya maombi ya kazi iliyoandikwa mahususi kwa ajili ya nafasi unayoomba.</p>
+                    <a href="#order" class="service-link" data-service="Kifurushi Kamili (CV + Cover Letter)">
+                        <span data-i18n="btn_select_service">Chagua Huduma</span> <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-file-alt"></i></div>
+                    <h3 data-i18n="s3_title">Barua za Maombi ya Kazi</h3>
+                    <p data-i18n="s3_desc">Uandishi wa Cover Letter za kitaalamu (Kiswahili au Kiingereza) zinazokuweka mbele ya waombaji wengine.</p>
+                    <a href="#order" class="service-link" data-service="Barua za Maombi ya Kazi">
+                        <span data-i18n="btn_select_service">Chagua Huduma</span> <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon-box"><i class="fab fa-linkedin"></i></div>
+                    <h3 data-i18n="s4_title">LinkedIn & Profile Optimization</h3>
+                    <p data-i18n="s4_desc">Tunaboresha wasifu wako wa LinkedIn na nyaraka nyingine za kitaalamu ili kuvutia waajiri mtandaoni.</p>
+                    <a href="#order" class="service-link" data-service="LinkedIn & Profile Optimization">
+                        <span data-i18n="btn_select_service">Chagua Huduma</span> <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-folder-open"></i></div>
+                    <h3 data-i18n="s5_title">Nyaraka Nyingine za Kitaalamu</h3>
+                    <p data-i18n="s5_desc">Motivation letters, personal statements, recommendation letters, na barua za kikazi za aina zote.</p>
+                    <a href="#order" class="service-link" data-service="Nyaraka Nyingine za Kitaalamu">
+                        <span data-i18n="btn_select_service">Chagua Huduma</span> <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-edit"></i></div>
+                    <h3 data-i18n="s6_title">Uhakiki na Marekebisho ya CV</h3>
+                    <p data-i18n="s6_desc">Tunapitia CV yako iliyopo, tunarekebisha makosa ya lugha, mpangilio, na kuipa muonekano mpya.</p>
+                    <a href="#order" class="service-link" data-service="Uhakiki na Marekebisho ya CV">
+                        <span data-i18n="btn_select_service">Chagua Huduma</span> <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="process section" id="process">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle" data-i18n="proc_sub">Hatua Rahisi</span>
+                <h2 data-i18n="proc_title">Jinsi Tunavyofanya Kazi</h2>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-num">1</div>
+                    <h3 data-i18n="step1_title">Tuma Taarifa Zako</h3>
+                    <p data-i18n="step1_desc">Jaza fomu hapo chini au tutumie CV yako ya zamani na taarifa za kazi unayoomba kupitia WhatsApp.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">2</div>
+                    <h3 data-i18n="step2_title">Tunatengeneza Nyaraka</h3>
+                    <p data-i18n="step2_desc">Wataalamu wetu wanaandaa na kupangilia CV au barua yako kwa viwango vya juu vya kitaalamu.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">3</div>
+                    <h3 data-i18n="step3_title">Pokea na Uombe Kazi</h3>
+                    <p data-i18n="step3_desc">Unapokea nakala zako katika mfumo wa PDF na Word zikiwa tayari kutumwa kwa waajiri.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order / Contact Section -->
+    <section class="order section bg-blue" id="order">
+        <div class="container order-grid">
+            <div class="order-info">
+                <span class="badge badge-light">GB Quality – CV & Job Application Services</span>
+                <h2 data-i18n="order_title">Uko Tayari Kuanza Safari Yako ya Mafanikio?</h2>
+                <p data-i18n="order_desc">
+                    Jaza taarifa zako fupi hapa na tutawasiliana nawe moja kwa moja kupitia WhatsApp kuanza maandalizi ya CV au barua yako ya maombi.
+                </p>
+                <div class="contact-methods">
+                    <div class="c-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <strong>WhatsApp</strong>
+                            <span>+255 673 099 870</span>
+                        </div>
+                    </div>
+                    <div class="c-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong data-i18n="contact_email_label">Barua Pepe</strong>
+                            <span>abdulkarimausi14@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <form class="order-form" id="orderForm">
+                <h3 data-i18n="form_title">Weka Oda Yako Hapa</h3>
+                <div class="form-group">
+                    <label for="fullName" data-i18n="form_name_label">Jina Lako Kamili</label>
+                    <input type="text" id="fullName" placeholder="Andika Jina Lako" required>
+                </div>
+                <div class="form-group">
+                    <label for="serviceType" data-i18n="form_service_label">Huduma Unayohitaji</label>
+                    <select id="serviceType" required>
+                        <option value="Utengenezaji wa CV Mpya" data-i18n="opt_1">Utengenezaji wa CV Mpya</option>
+                        <option value="Kifurushi Kamili (CV + Cover Letter)" selected data-i18n="opt_2">Kifurushi Kamili (CV + Cover Letter)</option>
+                        <option value="Barua za Maombi ya Kazi" data-i18n="opt_3">Barua za Maombi ya Kazi (Cover Letter)</option>
+                        <option value="LinkedIn & Profile Optimization" data-i18n="opt_4">LinkedIn & Profile Optimization</option>
+                        <option value="Nyaraka Nyingine za Kitaalamu" data-i18n="opt_5">Nyaraka Nyingine za Kitaalamu</option>
+                        <option value="Uhakiki na Marekebisho ya CV" data-i18n="opt_6">Uhakiki na Marekebisho ya CV</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="docLang" data-i18n="form_doclang_label">Lugha ya Nyaraka</label>
+                    <select id="docLang">
+                        <option value="English" data-i18n="lang_en">Kiingereza (English)</option>
+                        <option value="Kiswahili" data-i18n="lang_sw">Kiswahili</option>
+                        <option value="Zote Mbili" data-i18n="lang_both">Zote Mbili (English & Kiswahili)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="details" data-i18n="form_notes_label">Maelezo ya Ziada (Si lazima)</label>
+                    <textarea id="details" rows="3" placeholder="Andika taaluma yako au kazi unayoomba..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-whatsapp btn-block">
+                    <i class="fab fa-whatsapp"></i> <span data-i18n="form_submit">Tuma Oda Kupitia WhatsApp</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <span class="brand-name">GB <span>QUALITY</span></span>
+            </div>
+            <div class="footer-links">
+                <p data-i18n="footer_desc">GB Quality – CV & Job Application Services. Tunakusaidia kujenga wasifu wa kitaalamu unaokutambulisha vizuri kwa waajiri.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> GB Quality. <span data-i18n="footer_rights">Haki Zote Zimehifadhiwa.</span></p>
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
